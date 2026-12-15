@@ -1,6 +1,6 @@
 # Supermarket Management System
 
-A multi-branch desktop supermarket management system designed to centralize accounts, products, branch stock, sales transactions, and reporting into a single system.
+An **Advanced Database** academic project featuring a multi-branch desktop supermarket management system designed to centralize accounts, products, branch stock, sales transactions, and reporting into a single system.
 
 ## Key Features & Roles
 - **Role-Based Access Control (RBAC):** Supports **Global Admin**, **Local Admin (Manager)**, and **Cashier** roles with dedicated permissions.
@@ -17,7 +17,6 @@ A multi-branch desktop supermarket management system designed to centralize acco
 - **Desktop UI / Frontend:** Java Swing Framework
 - **Database:** MySQL Database
 - **Database Connectivity:** JDBC (Java Database Connectivity), MySQL Connector/J Driver
-- **Security & Access Control:** Role-Based Access Control (RBAC) via `UserSession`
 
 ## Testing & Quality Assurance
 - **Unit Testing:** Insert, update, and delete operations
